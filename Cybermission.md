@@ -1,6 +1,6 @@
 
 
-### Protect Game 01
+# Protect Game 01
 
 ## How did your design choices improve system resilience?
 I chose security over everythign else and I didnt get any sort of breach. Though the cost went almost to above 100% of the budge on multiple times
@@ -17,7 +17,7 @@ Didn't have any sort of breach
 
 
 
-### Defense Game 02
+# Defense Game 02
 
 ## What indicators helped you spot intrusions?
 
@@ -36,7 +36,7 @@ My repsonse strategies was pressing defend and it worked
 There was some false positives I dont know why this question is in this section and I got them wrong and denied them. 
 
 
-### game 03
+# game 03
 
 
 ## Which techniques were most helpful in decrypting or understanding messages?
