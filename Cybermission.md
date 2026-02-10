@@ -3,7 +3,7 @@
 # Protect Game 01
 
 ## How did your design choices improve system resilience?
-I chose security over everythign else and I didnt get any sort of breach. Though the cost went almost to above 100% of the budge on multiple times
+I chose security over everything else and I didn't get any sort of breach. Though the cost went almost to above 100% of the budge on multiple times
 
 
 ## What tradeoffs occurred between security strength, cost, and usability?
@@ -44,5 +44,14 @@ There was some false positives I dont know why this question is in this section 
 
 ## What challenges did you face in extracting actionable intel? I faced second guessing myself when trying to fill in the blanks 
 
-## How did time constraints or complexity affect your decisions? The time pressure made it worse whe ntrying to prcoess the infomation and because of that I was skimming past things that the nwould lead me to getting it wrong 
+## How did time constraints or complexity affect your decisions? The time pressure made it worse when trying to process the information and because of that I was skimming past things that the would lead me to getting it wrong 
 
+
+
+# game 04
+
+## What investigative strategies helped locate the threat?
+
+## Did you rely on pattern recognition, source analysis, or another method?
+
+## How did urgency affect your approach?
