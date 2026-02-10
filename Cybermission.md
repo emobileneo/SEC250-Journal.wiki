@@ -39,10 +39,10 @@ There was some false positives I dont know why this question is in this section 
 # game 03
 
 
-## Which techniques were most helpful in decrypting or understanding messages?
+## Which techniques were most helpful in decrypting or understanding messages? The most helpful way of decrypting hte message was matchign up misisng words as well as as misisng locaitons 
 
 
-## What challenges did you face in extracting actionable intel?
+## What challenges did you face in extracting actionable intel? I faced second guessing myself when trying to fill in the blanks 
 
-## How did time constraints or complexity affect your decisions?
+## How did time constraints or complexity affect your decisions? The time pressure made it worse whe ntrying to prcoess the infomation and because of that I was skimming past things that the nwould lead me to getting it wrong 
 
