@@ -14,3 +14,35 @@ If I wanted any sort of extensive security improvements it would also have a slo
 ## Breaches
 
 Didn't have any sort of breach
+
+
+
+### Defense Game 02
+
+## What indicators helped you spot intrusions?
+
+If they were requesting or doing a lot of things in an short amoutn of time, if they did some sort of attack, or if they were from a nremote pl ac e doing a lot of things
+
+
+
+## How effective were your detection and response strategies?
+
+My repsonse strategies was pressing defend and it worked
+
+
+## Did you face false positives or negatives? What was their impact on usability?
+
+
+There was some false positives I dont know why this question is in this section and I got them wrong and denied them. 
+
+
+### game 03
+
+
+## Which techniques were most helpful in decrypting or understanding messages?
+
+
+## What challenges did you face in extracting actionable intel?
+
+## How did time constraints or complexity affect your decisions?
+
