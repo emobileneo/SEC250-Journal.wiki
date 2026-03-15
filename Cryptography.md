@@ -29,7 +29,8 @@ Decoded both down to the wikipedia page
 
 Added both me and my partners keys
 <img width="1022" height="448" alt="image" src="https://github.com/user-attachments/assets/286c162c-8c4d-45ae-ac30-6324f73821f0" />
-<img width="1027" height="769" alt="image" src="https://github.com/user-attachments/assets/dec21130-469c-4194-bbcd-bbd40b5e214d" />
+<img width="1009" height="522" alt="image" src="https://github.com/user-attachments/assets/caa7a933-46b0-4c75-be39-2621591eb7b8" />
+
 <img width="1017" height="770" alt="image" src="https://github.com/user-attachments/assets/62d346eb-ad64-40b8-9990-c50ad53a6c50" />
 
 
