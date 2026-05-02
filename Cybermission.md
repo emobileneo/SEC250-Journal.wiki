@@ -51,7 +51,20 @@ There was some false positives I dont know why this question is in this section 
 # game 04
 
 ## What investigative strategies helped locate the threat?
+What helped me best was grouping up the large and smaller binary digits and going through each adn one of them to locate the threat
 
 ## Did you rely on pattern recognition, source analysis, or another method?
+The only real pattern recognition I had was memorizing the numbers to the nbetter match
+
 
 ## How did urgency affect your approach?
+The urgency didn't really affect my approach I made a few more mistakes here and there but apart from that none
+
+
+# game 04
+
+## The defend games was the hardest because of all the faking of being safe or an threat
+## No it wasn't really all the difficult just a lot more stuff to do
+## I don't really know what I would do differently, probably come in with a mindset of this is an ultimate challenge and not the previous levels
+
+
